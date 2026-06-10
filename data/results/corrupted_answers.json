@@ -1,0 +1,14 @@
+[
+  {
+    "question_id": "q_summary_0",
+    "agent_answer": "Based on my search of the indexed scholarly paper corpus, I was **unable to find the paper** titled **\"Operationalizing Reliability Gaps in Large Language Models: A Semi-Systematic Evidence Map of Reasoning, Factuality, Evaluation, and Retrieval-Augmented Generation.\"** \n\nThis paper does not appear to be present in the local corpus indexed from Crossref. I searched using both exact title lookup and semantic similarity queries, but no matching record was returned.\n\nIf you have additional information about this paper (such as a DOI, authors, or publication venue), please share it and I can attempt another search. Alternatively, you may want to check if the paper is available on a preprint server like arXiv, since the indexed corpus may not cover all recent or preprint publications."
+  },
+  {
+    "question_id": "q_authors_0",
+    "agent_answer": "Based on searches of the indexed corpus, I was unable to find a paper with the exact title **\"Operationalizing Reliability Gaps in Large Language Models: A Semi-Systematic Evidence Map of Reasoning, Factuality, Evaluation, and Retrieval-Augmented Generation\"**. The local paper corpus does not contain this work, so I cannot retrieve its authors from the available data.\n\nIf you have a DOI, arXiv ID, or another identifier for that paper, I could try a more targeted lookup. Otherwise, the information about the authors is not supported by the indexed corpus."
+  },
+  {
+    "question_id": "q_date_0",
+    "agent_answer": "I searched the local scholarly paper corpus thoroughly, but the research paper you asked about \u2014 **\"Operationalizing Reliability Gaps in Large Language Models: A Semi-Systematic Evidence Map of Reasoning, Factuality, Evaluation, and Retrieval-Augmented Generation\"** \u2014 is **not present in the indexed corpus**. Therefore, I cannot provide a verified publication date or official documentation date from the available resources.\n\nIf you have additional context (such as authors, a DOI, or a known repository like arXiv), I could attempt a more targeted search. Otherwise, the local corpus does not support an answer to this question."
+  }
+]

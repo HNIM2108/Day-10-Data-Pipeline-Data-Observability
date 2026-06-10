@@ -1,0 +1,14 @@
+[
+  {
+    "question_id": "q_summary_0",
+    "agent_answer": "The paper's main focus and core contribution is to **redefine and operationalize LLM reliability as a pipeline-level evaluation construct**\u2014moving beyond a single capability score. \n\nThe authors conducted a semi\u2011systematic evidence map of 77 studies and examine reliability across four interconnected dimensions:\n\n1. **Reasoning faithfulness** \u2013 whether reasoning traces reflect genuine logical processes rather than just correct answers.  \n2. **Factual grounding** \u2013 the distinction between truth and source\u2011supported evidence.  \n3. **Evaluation validity** \u2013 how benchmark scores can be affected by contamination, saturation, and protocol variation.  \n4. **Evidence\u2011use reliability in retrieval\u2011augmented generation (RAG)** \u2013 the dependence of RAG on retrieval relevance, source sufficiency, context utilisation, attribution, and calibrated refusal.\n\nThe core contribution is an **operational reliability\u2011gap framework** along with a set of testable propositions for diagnosing and improving interactions among reasoning, factuality, evaluation trust, evidence use, lateral reasoning, and multilingual fairness. This framework prescribes reliability\u2011centred evaluation protocols that include process verification, claim\u2011level grounding, contamination controls, uncertainty/refusal reporting, and stratified performance across languages, cultures, and domains."
+  },
+  {
+    "question_id": "q_authors_0",
+    "agent_answer": "The authors responsible for the research are **Kushal Budha** and **Nikesh Lagun**."
+  },
+  {
+    "question_id": "q_date_0",
+    "agent_answer": "Based on the indexed corpus, I was able to locate the paper you referenced. However, the metadata stored in the corpus for this paper does **not include a publication or official documentation date**.\n\n**Paper details found:**\n\n- **Title:** *Operationalizing Reliability Gaps in Large Language Models: A Semi-Systematic Evidence Map of Reasoning, Factuality, Evaluation, and Retrieval-Augmented Generation*\n- **Authors:** Kushal Budha, Nikesh Lagun\n- **DOI:** `10.21203/rs.3.rs-9882260/v1`\n- **Corpus entry:** The paper is indexed as a Research Square preprint (identified by the `rs.` prefix in the DOI).\n\nUnfortunately, the fields returned by the lookup and search tools (title, authors, categories, abstract) do not include a date or version timestamp. Therefore, **the publication date cannot be determined from the indexed corpus alone**.\n\nTo find the exact publication or posting date, you would need to consult the paper directly on the Research Square platform (e.g., via the DOI link) or check other bibliographic sources such as Crossref or Google Scholar. The corpus does not currently store that information for this entry."
+  }
+]

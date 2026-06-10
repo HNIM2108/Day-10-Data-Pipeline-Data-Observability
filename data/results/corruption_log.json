@@ -1,0 +1,26 @@
+[
+    {
+        "type": "drop_latest_records",
+        "details": "Dropped papers: ['10.21203/rs.3.rs-9882260/v1', '10.54254/2753-8818/2026.dl34055']"
+    },
+    {
+        "type": "blank_summary",
+        "details": "Made summary blank for paper: 10.22214/ijraset.2026.82233"
+    },
+    {
+        "type": "inject_noise",
+        "details": "Injected text noise into paper: 10.2139/ssrn.6761739"
+    },
+    {
+        "type": "truncate_title",
+        "details": "Truncated title from 'Industrial Multi-AI Agent Collaborative System based on Large-Small Model Fusion and Retrieval-Augmented Generation' to 'Industrial Multi-AI Agent'"
+    },
+    {
+        "type": "stale_publication_date",
+        "details": "Set publication date to 1900-01-01 for paper: 10.2139/ssrn.6713979"
+    },
+    {
+        "type": "add_duplicate_rows",
+        "details": "Duplicated row for paper: 10.2139/ssrn.6741395"
+    }
+]

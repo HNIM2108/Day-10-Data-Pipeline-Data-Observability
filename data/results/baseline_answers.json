@@ -1,0 +1,29 @@
+[
+  {
+    "question_id": "q_summary_0",
+    "question": "What is the main focus or core contribution discussed in the paper titled 'Operationalizing Reliability Gaps in Large Language Models: A Semi-Systematic Evidence Map of Reasoning, Factuality, Evaluation, and Retrieval-Augmented Generation'?",
+    "ground_truth": "According to the abstract of the paper, it focuses on: <title>Abstract</title>\n                <p>Large language models (LLMs) increasingly support reasoning, question answering, decision support, and retr...",
+    "agent_answer": "The paper's **main focus** is on **treating LLM reliability as a pipeline-level evaluation construct** rather than a single capability score. Using a semi-systematic evidence-map design, it synthesizes 77 studies across four linked dimensions:\n\n1. **Reasoning faithfulness** \u2013 whether reasoning traces are genuinely faithful to the model's decision process.\n2. **Factual grounding** \u2013 distinguishing truth from source-supported evidence.\n3. **Evaluation validity** \u2013 how benchmark scores can be affected by contamination, saturation, and protocol variation.\n4. **Evidence-use reliability in Retrieval-Augmented Generation (RAG)** \u2013 how RAG quality depends on retrieval relevance, source sufficiency, context utilization, attribution, and calibrated refusal.\n\nThe **core contribution** is an **operational reliability-gap framework** accompanied by a set of **testable propositions** that evaluate interactions among reasoning, factual grounding, evaluation trust, evidence use, lateral reasoning, and equitable multilingual reliability. This framework is designed to support **reliability-centered evaluation protocols** that include:\n\n- Process verification  \n- Claim-level grounding  \n- Contamination controls  \n- Uncertainty and refusal behaviors  \n- Stratified performance across language, culture, and domain contexts",
+    "ground_truth_doc_ids": [
+      "10.21203/rs.3.rs-9882260/v1"
+    ]
+  },
+  {
+    "question_id": "q_authors_0",
+    "question": "Who are the authors responsible for conducting the research in 'Operationalizing Reliability Gaps in Large Language Models: A Semi-Systematic Evidence Map of Reasoning, Factuality, Evaluation, and Retrieval-Augmented Generation'?",
+    "ground_truth": "The authors of this paper are: Kushal Budha, Nikesh Lagun.",
+    "agent_answer": "The authors responsible for conducting the research in that paper are **Kushal Budha** and **Nikesh Lagun**.",
+    "ground_truth_doc_ids": [
+      "10.21203/rs.3.rs-9882260/v1"
+    ]
+  },
+  {
+    "question_id": "q_date_0",
+    "question": "When was the research paper 'Operationalizing Reliability Gaps in Large Language Models: A Semi-Systematic Evidence Map of Reasoning, Factuality, Evaluation, and Retrieval-Augmented Generation' published or officially documented?",
+    "ground_truth": "The paper was published on 2026-06-02.",
+    "agent_answer": "Based on the information available in the indexed scholarly paper corpus, **the publication date for this paper is not recorded in the metadata**. The corpus entry for the paper (identified by DOI `10.21203/rs.3.rs-9882260/v1`) contains the title, authors, abstract, and categories, but **does not include a date field**.\n\nWhat I can tell you from the DOI is that this is a preprint hosted on **Research Square** (indicated by the `10.21203/rs.3.rs` prefix), but the exact posting or publication date cannot be determined from the corpus alone.\n\nTo find the precise date, you would need to look up the paper directly on the Research Square platform or via its DOI.",
+    "ground_truth_doc_ids": [
+      "10.21203/rs.3.rs-9882260/v1"
+    ]
+  }
+]

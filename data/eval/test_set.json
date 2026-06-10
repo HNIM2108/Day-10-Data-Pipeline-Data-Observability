@@ -1,0 +1,272 @@
+[
+    {
+        "id": "q_summary_0",
+        "question_type": "summary",
+        "question": "What is the main focus or core contribution discussed in the paper titled 'Operationalizing Reliability Gaps in Large Language Models: A Semi-Systematic Evidence Map of Reasoning, Factuality, Evaluation, and Retrieval-Augmented Generation'?",
+        "ground_truth": "According to the abstract of the paper, it focuses on: <title>Abstract</title>\n                <p>Large language models (LLMs) increasingly support reasoning, question answering, decision support, and retr...",
+        "ground_truth_doc_ids": [
+            "10.21203/rs.3.rs-9882260/v1"
+        ]
+    },
+    {
+        "id": "q_authors_0",
+        "question_type": "authors",
+        "question": "Who are the authors responsible for conducting the research in 'Operationalizing Reliability Gaps in Large Language Models: A Semi-Systematic Evidence Map of Reasoning, Factuality, Evaluation, and Retrieval-Augmented Generation'?",
+        "ground_truth": "The authors of this paper are: Kushal Budha, Nikesh Lagun.",
+        "ground_truth_doc_ids": [
+            "10.21203/rs.3.rs-9882260/v1"
+        ]
+    },
+    {
+        "id": "q_date_0",
+        "question_type": "date",
+        "question": "When was the research paper 'Operationalizing Reliability Gaps in Large Language Models: A Semi-Systematic Evidence Map of Reasoning, Factuality, Evaluation, and Retrieval-Augmented Generation' published or officially documented?",
+        "ground_truth": "The paper was published on 2026-06-02.",
+        "ground_truth_doc_ids": [
+            "10.21203/rs.3.rs-9882260/v1"
+        ]
+    },
+    {
+        "id": "q_summary_1",
+        "question_type": "summary",
+        "question": "What is the main focus or core contribution discussed in the paper titled 'Hallucination in Large Language Models and Retrieval-Augmented Generation: Mechanisms, Mitigation, and Evaluation'?",
+        "ground_truth": "According to the abstract of the paper, it focuses on: <jats:p>Large language models have demonstrated strong generative capability in question answering, dialogue, and other knowledge-intensive tasks. How...",
+        "ground_truth_doc_ids": [
+            "10.54254/2753-8818/2026.dl34055"
+        ]
+    },
+    {
+        "id": "q_authors_1",
+        "question_type": "authors",
+        "question": "Who are the authors responsible for conducting the research in 'Hallucination in Large Language Models and Retrieval-Augmented Generation: Mechanisms, Mitigation, and Evaluation'?",
+        "ground_truth": "The authors of this paper are: Haopeng Yang.",
+        "ground_truth_doc_ids": [
+            "10.54254/2753-8818/2026.dl34055"
+        ]
+    },
+    {
+        "id": "q_date_1",
+        "question_type": "date",
+        "question": "When was the research paper 'Hallucination in Large Language Models and Retrieval-Augmented Generation: Mechanisms, Mitigation, and Evaluation' published or officially documented?",
+        "ground_truth": "The paper was published on 2026-06-01.",
+        "ground_truth_doc_ids": [
+            "10.54254/2753-8818/2026.dl34055"
+        ]
+    },
+    {
+        "id": "q_summary_2",
+        "question_type": "summary",
+        "question": "What is the main focus or core contribution discussed in the paper titled 'Hybrid Graph Neural Network and Large Language Model Framework for Robust Knowledge Graph Question Answering via Retrieval-Augmented Generation'?",
+        "ground_truth": "According to the abstract of the paper, it focuses on: <jats:p>Knowledge graphs (KGs) hold facts about the world as connected triples, and they have become a backbone for any\nsystem that needs to reason ov...",
+        "ground_truth_doc_ids": [
+            "10.22214/ijraset.2026.82233"
+        ]
+    },
+    {
+        "id": "q_authors_2",
+        "question_type": "authors",
+        "question": "Who are the authors responsible for conducting the research in 'Hybrid Graph Neural Network and Large Language Model Framework for Robust Knowledge Graph Question Answering via Retrieval-Augmented Generation'?",
+        "ground_truth": "The authors of this paper are: Sohail Khan.",
+        "ground_truth_doc_ids": [
+            "10.22214/ijraset.2026.82233"
+        ]
+    },
+    {
+        "id": "q_date_2",
+        "question_type": "date",
+        "question": "When was the research paper 'Hybrid Graph Neural Network and Large Language Model Framework for Robust Knowledge Graph Question Answering via Retrieval-Augmented Generation' published or officially documented?",
+        "ground_truth": "The paper was published on 2026-05-31.",
+        "ground_truth_doc_ids": [
+            "10.22214/ijraset.2026.82233"
+        ]
+    },
+    {
+        "id": "q_summary_3",
+        "question_type": "summary",
+        "question": "What is the main focus or core contribution discussed in the paper titled 'AI-Powered Smart Advisory System for Precision Agriculture Using Large Language Models and Retrieval-Augmented Generation'?",
+        "ground_truth": "According to the abstract of the paper, it focuses on: <jats:p>An AI-powered smart advisory system for Precision Agriculture leveraging Large Language Models and Retrieval-Augmented Generation is presented...",
+        "ground_truth_doc_ids": [
+            "10.2139/ssrn.6761739"
+        ]
+    },
+    {
+        "id": "q_authors_3",
+        "question_type": "authors",
+        "question": "Who are the authors responsible for conducting the research in 'AI-Powered Smart Advisory System for Precision Agriculture Using Large Language Models and Retrieval-Augmented Generation'?",
+        "ground_truth": "The authors of this paper are: Jahnavi Bellapukonda.",
+        "ground_truth_doc_ids": [
+            "10.2139/ssrn.6761739"
+        ]
+    },
+    {
+        "id": "q_date_3",
+        "question_type": "date",
+        "question": "When was the research paper 'AI-Powered Smart Advisory System for Precision Agriculture Using Large Language Models and Retrieval-Augmented Generation' published or officially documented?",
+        "ground_truth": "The paper was published on 2026-05-20.",
+        "ground_truth_doc_ids": [
+            "10.2139/ssrn.6761739"
+        ]
+    },
+    {
+        "id": "q_summary_4",
+        "question_type": "summary",
+        "question": "What is the main focus or core contribution discussed in the paper titled 'Industrial Multi-AI Agent Collaborative System based on Large-Small Model Fusion and Retrieval-Augmented Generation'?",
+        "ground_truth": "According to the abstract of the paper, it focuses on: <jats:p>With the rapid advancement of intelligent manufacturing, industrial systems generate vast amounts of unstructured data, yet face significant c...",
+        "ground_truth_doc_ids": [
+            "10.2139/ssrn.6756498"
+        ]
+    },
+    {
+        "id": "q_authors_4",
+        "question_type": "authors",
+        "question": "Who are the authors responsible for conducting the research in 'Industrial Multi-AI Agent Collaborative System based on Large-Small Model Fusion and Retrieval-Augmented Generation'?",
+        "ground_truth": "The authors of this paper are: Xiao Lai, Han Wang, Min Liu, Li Bai.",
+        "ground_truth_doc_ids": [
+            "10.2139/ssrn.6756498"
+        ]
+    },
+    {
+        "id": "q_date_4",
+        "question_type": "date",
+        "question": "When was the research paper 'Industrial Multi-AI Agent Collaborative System based on Large-Small Model Fusion and Retrieval-Augmented Generation' published or officially documented?",
+        "ground_truth": "The paper was published on 2026-05-13.",
+        "ground_truth_doc_ids": [
+            "10.2139/ssrn.6756498"
+        ]
+    },
+    {
+        "id": "q_summary_5",
+        "question_type": "summary",
+        "question": "What is the main focus or core contribution discussed in the paper titled 'A Survey of Agentic GraphRAG: From Retrieval-augmented Generation to Graph-native Agents'?",
+        "ground_truth": "According to the abstract of the paper, it focuses on: <jats:p>&lt;div&gt;\n This survey provides a comprehensive analysis of Agentic GraphRAG, an emerging paradigm that integrates Graph-based Retrieval-Aug...",
+        "ground_truth_doc_ids": [
+            "10.2139/ssrn.6713979"
+        ]
+    },
+    {
+        "id": "q_authors_5",
+        "question_type": "authors",
+        "question": "Who are the authors responsible for conducting the research in 'A Survey of Agentic GraphRAG: From Retrieval-augmented Generation to Graph-native Agents'?",
+        "ground_truth": "The authors of this paper are: Zihan Chen, Lei Zheng, Di Zhu.",
+        "ground_truth_doc_ids": [
+            "10.2139/ssrn.6713979"
+        ]
+    },
+    {
+        "id": "q_date_5",
+        "question_type": "date",
+        "question": "When was the research paper 'A Survey of Agentic GraphRAG: From Retrieval-augmented Generation to Graph-native Agents' published or officially documented?",
+        "ground_truth": "The paper was published on 2026-05-12.",
+        "ground_truth_doc_ids": [
+            "10.2139/ssrn.6713979"
+        ]
+    },
+    {
+        "id": "q_summary_6",
+        "question_type": "summary",
+        "question": "What is the main focus or core contribution discussed in the paper titled 'Patch-Aware Retrieval-Augmented Generation for Large Language Model Decision Support in Transportation Infrastructure Delivery'?",
+        "ground_truth": "According to the abstract of the paper, it focuses on: <jats:p>Transportation infrastructure agencies rely on large, frequently updated specification documents to support materials acceptance, contract adm...",
+        "ground_truth_doc_ids": [
+            "10.2139/ssrn.6741395"
+        ]
+    },
+    {
+        "id": "q_authors_6",
+        "question_type": "authors",
+        "question": "Who are the authors responsible for conducting the research in 'Patch-Aware Retrieval-Augmented Generation for Large Language Model Decision Support in Transportation Infrastructure Delivery'?",
+        "ground_truth": "The authors of this paper are: Dan Liu, Hao Wang, Hao  Frank Yang, Maria Santo, Bin Hu, Giri Venkiteela.",
+        "ground_truth_doc_ids": [
+            "10.2139/ssrn.6741395"
+        ]
+    },
+    {
+        "id": "q_date_6",
+        "question_type": "date",
+        "question": "When was the research paper 'Patch-Aware Retrieval-Augmented Generation for Large Language Model Decision Support in Transportation Infrastructure Delivery' published or officially documented?",
+        "ground_truth": "The paper was published on 2026-05-10.",
+        "ground_truth_doc_ids": [
+            "10.2139/ssrn.6741395"
+        ]
+    },
+    {
+        "id": "q_summary_7",
+        "question_type": "summary",
+        "question": "What is the main focus or core contribution discussed in the paper titled '0346 Retrieval Augmented Generation Improves Large Language Model Performance in Sleep Medicine'?",
+        "ground_truth": "According to the abstract of the paper, it focuses on: <jats:title>Abstract</jats:title>\n                  <jats:sec>\n                    <jats:title>Introduction</jats:title>\n                    <jats:p>W...",
+        "ground_truth_doc_ids": [
+            "10.1093/sleep/zsag091.0346"
+        ]
+    },
+    {
+        "id": "q_authors_7",
+        "question_type": "authors",
+        "question": "Who are the authors responsible for conducting the research in '0346 Retrieval Augmented Generation Improves Large Language Model Performance in Sleep Medicine'?",
+        "ground_truth": "The authors of this paper are: Joseph Cheung, Pengze Li, Anshum Patel, SaiKrishna Vallamchetla, Het Contractor, Hayden Heninger, Cui Tao.",
+        "ground_truth_doc_ids": [
+            "10.1093/sleep/zsag091.0346"
+        ]
+    },
+    {
+        "id": "q_date_7",
+        "question_type": "date",
+        "question": "When was the research paper '0346 Retrieval Augmented Generation Improves Large Language Model Performance in Sleep Medicine' published or officially documented?",
+        "ground_truth": "The paper was published on 2026-05-08.",
+        "ground_truth_doc_ids": [
+            "10.1093/sleep/zsag091.0346"
+        ]
+    },
+    {
+        "id": "q_summary_8",
+        "question_type": "summary",
+        "question": "What is the main focus or core contribution discussed in the paper titled 'Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference'?",
+        "ground_truth": "According to the abstract of the paper, it focuses on: <jats:p>Abstract - This work focuses on the two crucial bottlenecks in Retrieval-Augmented Generation (RAG): high inference latency and expensive comp...",
+        "ground_truth_doc_ids": [
+            "10.55041/isjem07213"
+        ]
+    },
+    {
+        "id": "q_authors_8",
+        "question_type": "authors",
+        "question": "Who are the authors responsible for conducting the research in 'Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference'?",
+        "ground_truth": "The authors of this paper are: Dr. Sumalatha P, Manoj Kumar.",
+        "ground_truth_doc_ids": [
+            "10.55041/isjem07213"
+        ]
+    },
+    {
+        "id": "q_date_8",
+        "question_type": "date",
+        "question": "When was the research paper 'Speculative Retrieval-Augmented Generation for Cost-Efficient Large Language Model Inference' published or officially documented?",
+        "ground_truth": "The paper was published on 2026-05-06.",
+        "ground_truth_doc_ids": [
+            "10.55041/isjem07213"
+        ]
+    },
+    {
+        "id": "q_summary_9",
+        "question_type": "summary",
+        "question": "What is the main focus or core contribution discussed in the paper titled 'An Exploratory Study of Agentic Retrieval Augmented Generation for Mental Health Oriented Language Models'?",
+        "ground_truth": "According to the abstract of the paper, it focuses on: <jats:p>Mental health conditions affect over one billion individuals globally and remain challenging to assess accurately due to fragmented clinical d...",
+        "ground_truth_doc_ids": [
+            "10.32473/flairs.39.1.141782"
+        ]
+    },
+    {
+        "id": "q_authors_9",
+        "question_type": "authors",
+        "question": "Who are the authors responsible for conducting the research in 'An Exploratory Study of Agentic Retrieval Augmented Generation for Mental Health Oriented Language Models'?",
+        "ground_truth": "The authors of this paper are: Khoa Pham, Jiacheng Li, Hassan S. Al Khatib, Shahram Rahimi, Noorbakhsh Amiri Golilarz, Andy Perkins.",
+        "ground_truth_doc_ids": [
+            "10.32473/flairs.39.1.141782"
+        ]
+    },
+    {
+        "id": "q_date_9",
+        "question_type": "date",
+        "question": "When was the research paper 'An Exploratory Study of Agentic Retrieval Augmented Generation for Mental Health Oriented Language Models' published or officially documented?",
+        "ground_truth": "The paper was published on 2026-05-06.",
+        "ground_truth_doc_ids": [
+            "10.32473/flairs.39.1.141782"
+        ]
+    }
+]

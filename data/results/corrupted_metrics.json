@@ -1,0 +1,6 @@
+{
+  "retrieval_hit_rate": 0.45,
+  "mean_token_f1": 0.38,
+  "judge_accuracy": 0.4,
+  "mean_judge_score": 2.1
+}

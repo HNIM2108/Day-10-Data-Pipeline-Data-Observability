@@ -1,0 +1,12 @@
+{
+    "report_name": "corrupted_data_quality",
+    "success": false,
+    "total_rows": 23,
+    "checks": {
+        "row_count_check": "PASSED",
+        "paper_id_not_null_check": "PASSED",
+        "paper_id_unique_check": "FAILED (Unique count 22 vs Total 23)",
+        "title_not_null_check": "PASSED",
+        "summary_length_check": "FAILED (2 rows have too short or corrupted summary)"
+    }
+}
